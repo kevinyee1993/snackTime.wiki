@@ -29,6 +29,8 @@ Welcome to the colorMatch wiki!
     * How to implement sounds in a game
     * How to addEventListener when using different JavaScript files
 * Coded ability for player square to move laterally
+* Added restraints to player square movements so that it cannot move out of the page
+* Added ability for player square to change colors by pressing A, S, D, or F
 
 ### Timeline
 * Monday
