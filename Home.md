@@ -16,7 +16,7 @@ Welcome to the colorMatch wiki!
 * Canvas
 * Webpack 
 
-### Wireframes
+### Wireframe
 ![Imgur](https://i.imgur.com/MpEHlGZ.png)
 
 ### Work Accomplished Over the Weekend
