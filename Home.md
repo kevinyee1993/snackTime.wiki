@@ -28,6 +28,8 @@ Welcome to the colorMatch wiki!
 * Doing research on:
     * How to implement sounds in a game
     * How to addEventListener when using different JavaScript files
+* Coded ability for player square to move laterally
+
 ### Timeline
 * Monday
     * Get player controls working (move left/right and switch colors with A,S,D,F)
