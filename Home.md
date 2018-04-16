@@ -12,12 +12,22 @@ Welcome to the colorMatch wiki!
 
 ### Technologies
 * JavaScript
+* HTML/CSS
 * Canvas
 * Webpack 
 
 ### Wireframes
 ### Work Accomplished Over the Weekend
+* Completed MDN 2D breakout game to learn Canvas
+* Planned out the general rules of the game
+* Started coding out skeleton
+    * Set up webpack
+    * Set up player and game classes
+* Doing research on:
+    * How to implement sounds in a game
+    * How to addEventListener when using different JavaScript files
 ### Timeline
+* Monday
 ### Bonus features
 * Users can select different difficulties
     * Could have more colors to switch through, shapes could fall faster, fewer lives, etc.
