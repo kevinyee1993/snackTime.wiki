@@ -17,6 +17,8 @@ Welcome to the colorMatch wiki!
 * Webpack 
 
 ### Wireframes
+![Imgur](https://i.imgur.com/MpEHlGZ.png)
+
 ### Work Accomplished Over the Weekend
 * Completed MDN 2D breakout game to learn Canvas
 * Planned out the general rules of the game
