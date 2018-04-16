@@ -28,6 +28,21 @@ Welcome to the colorMatch wiki!
     * How to addEventListener when using different JavaScript files
 ### Timeline
 * Monday
+    * Get player controls working (move left/right and switch colors with A,S,D,F)
+    * Finish random falling shapes
+        * No more than 1 block per row
+        * Random colors each spawn
+* Tuesday
+    * Game logic/scoring system
+* Wednesday
+    * Get audio working
+    * Mute functionality
+* Thursday
+    * Styling
+    * "How to Play" page
+    * Pause game
+* Friday
+    * Styling
 ### Bonus features
 * Users can select different difficulties
     * Could have more colors to switch through, shapes could fall faster, fewer lives, etc.
