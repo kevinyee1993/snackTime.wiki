@@ -2,13 +2,13 @@ Welcome to the colorMatch wiki!
 
 # ColorMatch Proposal
 ### MVP Features
-* Player character that can move laterally and switch colors
-* Falling shapes of different colors generated randomly that the user can catch
+* Player character that can move laterally and switch animals
+* Falling food items generated randomly that the user can catch
 * A life system
 * A scoring system
-* Sounds for different actions (when user catches a color, misses a color, etc.)
-* A how to play page
-* Options to mute or pause the game
+* Sounds for different actions (when user catches a food item, misses a food item, etc.)
+* Instructions somewhere on the page
+* Options to mute the game
 
 ### Technologies
 * JavaScript
